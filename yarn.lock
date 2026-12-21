@@ -5,9 +5,9 @@ __metadata:
   version: 10
   cacheKey: 10c0
 
-"@babel/cli@npm:^8.1.7":
-  version: 8.1.7
-  resolution: "@babel/cli@npm:8.1.7"
+"@babel/cli@npm:^8.1.8":
+  version: 8.1.8
+  resolution: "@babel/cli@npm:8.1.8"
   dependencies:
     "@jridgewell/trace-mapping": "npm:^0.3.31"
     chokidar: "npm:^6.0.1"
@@ -19,7 +19,7 @@ __metadata:
     "@babel/core": ^8.0.0
   bin:
     babel: bin/babel.js
-  checksum: 10c0/4b7f7aa2e6304723175bc02a875008661cf6ad6ed4fe0c6b1cda34d8eef9720e0dd32c421975c435c3ad09e99fd274b3225ae41be85613ab5ad1dd7033d0692c
+  checksum: 10c0/1c05d96fc54aa4fc496167cf63deec316f59000efa863f082bc7187949f6bbae959117fdd79a720490eba2f03735b14163560b761db711b8bbf4699dd286ced1
   languageName: node
   linkType: hard
 
@@ -6993,7 +6993,7 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "stne-log-parser@workspace:."
   dependencies:
-    "@babel/cli": "npm:^8.1.7"
+    "@babel/cli": "npm:^8.1.8"
     "@babel/core": "npm:^8.1.8"
     "@babel/preset-env": "npm:^8.1.5"
     cross-env: "npm:^10.1.0"
