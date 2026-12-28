@@ -6741,7 +6741,7 @@ __metadata:
     jest: "npm:^30.5.2"
     regex: "npm:^6.1.0"
     terser-webpack-plugin: "npm:^5.6.1"
-    webpack: "npm:^5.114.0"
+    webpack: "npm:^5.114.4"
     webpack-cli: "npm:^8.0.0"
     webpack-dev-server: "npm:^6.4.1"
     webpack-merge: "npm:^6.0.1"
@@ -7326,9 +7326,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"webpack@npm:^5.114.0":
-  version: 5.114.0
-  resolution: "webpack@npm:5.114.0"
+"webpack@npm:^5.114.4":
+  version: 5.114.4
+  resolution: "webpack@npm:5.114.4"
   dependencies:
     "@types/estree": "npm:^1.0.8"
     "@types/json-schema": "npm:^7.0.15"
@@ -7351,7 +7351,7 @@ __metadata:
       optional: true
   bin:
     webpack: bin/webpack.js
-  checksum: 10c0/3a405cb64fca5a9be0ee5683860ed9b697317d2221c2fa9fd59c927cffe3edf71c4f03ac47bc6c4b1fdec89d381604d9f789eaff733c6f005f01eed5209afe21
+  checksum: 10c0/8945fe1e9444ad0085481c868ee142c3f1b2b5a1deff038a7afbf95585a9bef0da8781e79ab59cad9efa792c5db3e5c9a9d14edadcf6f54dda9c74aede801ff6
   languageName: node
   linkType: hard
 
